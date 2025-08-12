@@ -1,0 +1,66 @@
+{
+  "timestamp": "2025-08-12T13:45:00Z",
+  "profile": "default",
+  "database": {
+    "totalSizeBytes": 104857600,
+    "totalSize": "100 MB",
+    "totalSizeMB": 100.0
+  },
+  "summary": {
+    "totalTables": 4,
+    "totalRows": 15420,
+    "totalSizeMB": 85.5,
+    "largestTable": {
+      "schema": "test_schema",
+      "table": "Products",
+      "rowCount": 10000,
+      "totalSize": "50 MB",
+      "sizeBytes": 52428800,
+      "sizeMB": 50.0,
+      "tableSize": "45 MB",
+      "indexesSize": "5 MB"
+    }
+  },
+  "tables": [
+    {
+      "schema": "test_schema",
+      "table": "Products",
+      "rowCount": 10000,
+      "totalSize": "50 MB",
+      "sizeBytes": 52428800,
+      "sizeMB": 50.0,
+      "tableSize": "45 MB",
+      "indexesSize": "5 MB"
+    },
+    {
+      "schema": "test_schema",
+      "table": "Orders",
+      "rowCount": 5000,
+      "totalSize": "25 MB",
+      "sizeBytes": 26214400,
+      "sizeMB": 25.0,
+      "tableSize": "20 MB",
+      "indexesSize": "5 MB"
+    },
+    {
+      "schema": "test_schema",
+      "table": "OrderLines",
+      "rowCount": 15000,
+      "totalSize": "8.5 MB",
+      "sizeBytes": 8912896,
+      "sizeMB": 8.5,
+      "tableSize": "7 MB",
+      "indexesSize": "1.5 MB"
+    },
+    {
+      "schema": "test_schema",
+      "table": "Customers",
+      "rowCount": 420,
+      "totalSize": "2 MB",
+      "sizeBytes": 2097152,
+      "sizeMB": 2.0,
+      "tableSize": "1.8 MB",
+      "indexesSize": "200 KB"
+    }
+  ]
+}
